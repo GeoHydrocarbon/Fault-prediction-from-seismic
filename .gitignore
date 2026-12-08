@@ -1,0 +1,13 @@
+# Never commit large seismic volumes, logs, or temporary outputs
+*.sgy
+*.segy
+*.dlis
+*.las
+*.npy
+*.npz
+output_sgy/
+outputs/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
